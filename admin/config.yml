@@ -2,7 +2,7 @@
 
 backend:
   name: github
-  repo: YOUR-GITHUB-USERNAME/YOUR-REPO-NAME # <-- change this
+  repo: arvola/cmstest2
   branch: main
   # For more than one person, deploy the sveltia-cms-auth worker and add:
   # base_url: https://sveltia-cms-auth.YOUR-SUBDOMAIN.workers.dev
