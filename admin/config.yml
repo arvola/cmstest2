@@ -1,0 +1,46 @@
+# yaml-language-server: $schema=https://unpkg.com/@sveltia/cms/schema/sveltia-cms.json
+
+backend:
+  name: github
+  repo: YOUR-GITHUB-USERNAME/YOUR-REPO-NAME # <-- change this
+  branch: main
+  # For more than one person, deploy the sveltia-cms-auth worker and add:
+  # base_url: https://sveltia-cms-auth.YOUR-SUBDOMAIN.workers.dev
+
+media_folder: /public/uploads
+public_folder: /uploads
+
+collections:
+  - name: posts
+    label: Blog posts
+    label_singular: Blog post
+    folder: /content/posts
+    extension: md
+    create: true
+    fields:
+      - { label: Title, name: title, widget: string }
+      - { label: Date, name: date, widget: datetime, type: date }
+      - { label: Summary, name: summary, widget: text, required: false }
+      - label: Body
+        name: body
+        widget: richtext
+        # "image" is built in: Source, Alt Text, Title and Caption fields.
+        # "gallery" is the custom component in admin/gallery.js.
+        editor_components: [image, gallery]
+
+  - name: data
+    label: Home page
+    files:
+      - name: links
+        label: Links
+        file: /data/links.yml
+        fields:
+          - label: Links
+            name: links
+            widget: list
+            label_singular: Link
+            fields:
+              - { label: Name, name: name, widget: string }
+              - { label: URL, name: url, widget: string }
+              - { label: Description, name: description, widget: text, required: false }
+              - { label: Logo, name: logo, widget: image, required: false }
