@@ -2,7 +2,7 @@
 
 backend:
   name: github
-  repo: arvola/cmstest2
+  repo: YOUR-GITHUB-USERNAME/YOUR-REPO-NAME # <-- change this
   branch: main
   # For more than one person, deploy the sveltia-cms-auth worker and add:
   # base_url: https://sveltia-cms-auth.YOUR-SUBDOMAIN.workers.dev
@@ -28,19 +28,53 @@ collections:
         # "gallery" is the custom component in admin/gallery.js.
         editor_components: [image, gallery]
 
+  # Home page links: categories, each with its own list of links.
+  # Real data converted from arvola.github.io (7 categories, 35 links).
   - name: data
     label: Home page
     files:
       - name: links
         label: Links
-        file: /data/links.yml
+        file: /src/links.yml
+        media_folder: /src/logos
+        public_folder: /src/logos
         fields:
-          - label: Links
-            name: links
+          - label: Categories
+            name: categories
             widget: list
-            label_singular: Link
+            label_singular: Category
+            summary: '{{fields.title}}'
             fields:
-              - { label: Name, name: name, widget: string }
-              - { label: URL, name: url, widget: string }
-              - { label: Description, name: description, widget: text, required: false }
-              - { label: Logo, name: logo, widget: image, required: false }
+              - { label: Title, name: title, widget: string }
+              - label: Icon
+                name: icon
+                widget: select
+                options:
+                  - { label: 'Link (This Is My)', value: this-is-my }
+                  - { label: 'Bug (This Is Her)', value: this-is-her }
+                  - { label: Food, value: food }
+                  - { label: Woodworking, value: woodworking }
+                  - { label: Gardening, value: gardening }
+                  - { label: Shopping, value: shopping }
+                  - { label: '3D Printing', value: 3-d-printing }
+              - label: Links
+                name: links
+                widget: list
+                label_singular: Link
+                summary: '{{fields.name}}'
+                fields:
+                  - { label: Name, name: name, widget: string }
+                  - { label: Description, name: subtitle, widget: string }
+                  - label: URL
+                    name: url
+                    widget: string
+                    pattern: ['^https?://', 'Must start with http:// or https://']
+                  - { label: Logo, name: logo, widget: image, required: false }
+                  - label: Logo shape
+                    name: process
+                    widget: select
+                    default: none
+                    options:
+                      - { label: 'Keep as is (just resize)', value: none }
+                      - { label: 'Crop to a circle', value: crop }
+                      - { label: 'Add margin, then crop to a circle', value: extend }

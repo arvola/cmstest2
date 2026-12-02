@@ -1,0 +1,196 @@
+categories:
+- title: This Is My
+  icon: this-is-my
+  links:
+  - name: GitHub
+    subtitle: Mikael's GitHub account.
+    url: https://github.com/arvola
+    logo: /src/logos/git-hub-3d2ddbf33c43c4c20f1f824792a5ec27.png
+    process: none
+  - name: LinkedIn
+    subtitle: Mikael's LinkedIn account.
+    url: https://www.linkedin.com/in/mikael-arvola-08471979/
+    logo: /src/logos/linked-in-cbcbc5cf161869e80d0487075c3c67d8.png
+    process: none
+  - name: Woodworking Blog
+    subtitle: Mikael's blog on woodworking projects.
+    url: https://arvola.com/woodwork
+    logo: /src/logos/woodworking-blog-720a0c592f548f8da61fc740c9a5adfb.png
+    process: none
+  - name: BoardGameGeek
+    subtitle: Our board game collection.
+    url: https://boardgamegeek.com/collection/user/orblog?gallery=large&rankobjecttype=subtype&rankobjectid=1&columns=title%7Cstatus%7Cversion%7Crating%7Cbggrating%7Cplays%7Ccomment%7Ccommands&geekranks=Board%20Game%20Rank&excludesubtype=boardgameexpansion&own=1&objecttype=thing&ff=1&subtype=boardgame
+    logo: /src/logos/board-game-geek-2f45bd085a93ccac4f6057efc8dbb665.png
+    process: none
+  - name: Workplace
+    subtitle: U of I Graduate College.
+    url: https://grad.illinois.edu/
+    logo: /src/logos/workplace-0a66d6cf9532d51a7382af84cc5a4a53.png
+    process: none
+  - name: TIDAL
+    subtitle: Music profile.
+    url: https://tidal.com/browse/user/26657545
+    logo: /src/logos/tidal-aa6853899cca4d13b275f97b2b598258.png
+    process: none
+  - name: Piano Tech
+    subtitle: Max-In Tune's Daniel.
+    url: https://www.maxintune.com/
+    logo: /src/logos/piano-tech-f02a4316bdceeef25a56adbbc4251134.png
+    process: none
+- title: This Is Her
+  icon: this-is-her
+  links:
+  - name: TIDAL
+    subtitle: Her music profile.
+    url: https://tidal.com/browse/user/188173640
+    logo: /src/logos/tidal-aa6853899cca4d13b275f97b2b598258.png
+    process: none
+  - name: LibraryThing
+    subtitle: Book catalog.
+    url: https://www.librarything.com/profile/coleoptera
+    logo: /src/logos/library-thing-f86c488353a5adb7103a765685c24d0b.png
+    process: none
+  - name: TinyCat
+    subtitle: Book catalog as well.
+    url: https://www.librarycat.org/lib/coleoptera
+    logo: /src/logos/tiny-cat-dadb0e27021ae432297a1c6d4c59bb35.png
+    process: none
+- title: Food
+  icon: food
+  links:
+  - name: Curio Spice
+    subtitle: Great, ethical spices.
+    url: https://curiospice.com/
+    logo: /src/logos/curio-spice-c989007d17686c83f7e1c4fe84172c3a.png
+    process: none
+  - name: Burlap & Barrel
+    subtitle: Select spices.
+    url: https://www.burlapandbarrel.com/
+    logo: /src/logos/burlap-barrel-92b628e86cab9809b352231dc95ccd4d.png
+    process: none
+  - name: Hibiki-An
+    subtitle: The best green tea.
+    url: https://www.hibiki-an.com/
+    logo: /src/logos/hibiki-an-a38588e9221a27a7aee9ce5025950621.png
+    process: none
+  - name: Adagio Teas
+    subtitle: The best rooibos.
+    url: https://www.adagio.com/
+    logo: /src/logos/adagio-teas-f176add9768efefa5899ea464e87d0ce.png
+    process: none
+- title: Woodworking
+  icon: woodworking
+  links:
+  - name: CU Woodshop Supply
+    subtitle: Local source of good lumber.
+    url: https://www.cuwoodshop.com/
+    logo: /src/logos/cu-woodshop-supply-24b64587be5091b0b7a421c151f8df00.png
+    process: none
+  - name: Paul Sellers
+    subtitle: Great woodworking teacher.
+    url: https://paulsellers.com/
+    logo: /src/logos/paul-sellers-5120150603d7894cf49063fb93ee3f85.png
+    process: none
+  - name: Hyperkitten
+    subtitle: Excellent source for tools.
+    url: https://hyperkitten.com/
+    logo: /src/logos/hyperkitten-2c9b19310e80f8e64cf9f441c688efae.png
+    process: none
+  - name: Lost Art Press
+    subtitle: Fancy books on woodworking.
+    url: https://lostartpress.com/
+    logo: /src/logos/lost-art-press-2dbca9bece887190e8348e5b5e717d1d.png
+    process: none
+- title: Gardening
+  icon: gardening
+  links:
+  - name: Illinois Extension
+    subtitle: Local University extension.
+    url: https://extension.illinois.edu/global/horticulture
+    logo: /src/logos/illinois-extension-0a66d6cf9532d51a7382af84cc5a4a53.png
+    process: none
+  - name: Country Arbors Nursery
+    subtitle: Great local nursery.
+    url: https://countryarbors.com/
+    logo: /src/logos/country-arbors-nursery-5f33ffe19e7b9b943af02fe2bf53cea8.png
+    process: none
+  - name: Johnny's Seeds
+    subtitle: Seends and tools.
+    url: https://www.johnnyseeds.com/
+    logo: /src/logos/johnnys-seeds-21c71fb644a00c99972ba679d92992fd.png
+    process: none
+  - name: Prairie Moon Nursery
+    subtitle: Native plants.
+    url: https://www.prairiemoon.com/
+    logo: /src/logos/prairie-moon-nursery-0659872a8829051e5f5232b56d111240.png
+    process: none
+  - name: Lee Valley
+    subtitle: Quality gardening tools and supplies.
+    url: https://www.leevalley.com/
+    logo: /src/logos/lee-valley-60b737243978fff703e18438cbf57eb0.png
+    process: none
+  - name: Rain garden LibGuides
+    subtitle: Good info on rain gardens.
+    url: https://guides.library.illinois.edu/raingarden
+    logo: /src/logos/rain-garden-lib-guides-0a66d6cf9532d51a7382af84cc5a4a53.png
+    process: none
+- title: Shopping
+  icon: shopping
+  links:
+  - name: JetPens
+    subtitle: Cool pens and stationery.
+    url: https://www.jetpens.com/
+    logo: /src/logos/jet-pens-5092e725f780d9956c6e512919f83346.png
+    process: none
+  - name: ElohirLeather
+    subtitle: Awesome leather journals.
+    url: https://www.etsy.com/shop/ElrohirLeather
+    logo: /src/logos/elohir-leather-61e0738c7ffb4d5f4a44640b89aa3cf0.png
+    process: none
+  - name: Oberon Design
+    subtitle: More awesome leather things.
+    url: https://www.oberondesign.com/
+    logo: /src/logos/oberon-design-83c9774ae65a97858aa6a764be2180f3.png
+    process: none
+  - name: Fabrikate
+    subtitle: Cool bags and purses.
+    url: https://www.fabrikate.net/
+    logo: /src/logos/fabrikate-291701e4107232af770ef0695d2cf400.jpeg
+    process: none
+  - name: McMaster-Carr
+    subtitle: ALL the hardware.
+    url: https://www.mcmaster.com/
+    logo: /src/logos/mc-master-carr-ea057d9ae418cb050081272792f53c8c.png
+    process: none
+  - name: SparkFun
+    subtitle: Arduino and other electronics.
+    url: https://www.sparkfun.com/
+    logo: /src/logos/spark-fun-bae9d6e4f6199a4e8c081bfff3c30578.png
+    process: none
+  - name: MarieWrightPottery
+    subtitle: Wonderful crystal glaze pottery.
+    url: https://www.etsy.com/shop/MarieWrightPottery
+    process: none
+- title: 3D Printing
+  icon: 3-d-printing
+  links:
+  - name: Prusa Research
+    subtitle: Solid, reliable 3D printers.
+    url: https://www.prusa3d.com/
+    logo: /src/logos/prusa-research-9d4f55d1b43d9136b51bc6b6414a0c5e.png
+    process: none
+  - name: Printables
+    subtitle: Best site for 3D models.
+    url: https://www.printables.com/
+    logo: /src/logos/printables-1b49c652240af84a4a82bfec807aa4c7.png
+    process: none
+  - name: Thingiverse
+    subtitle: Secondary site for models.
+    url: https://www.thingiverse.com/
+    logo: /src/logos/thingiverse-bf114e2bb1f90d435ddd33f7a2a1a0e3.png
+    process: none
+  - name: Printed Solid
+    subtitle: Great filaments and supplies.
+    url: https://www.printedsolid.com/
+    logo: /src/logos/printed-solid-de209e07dd879793cd85024d2255d96a.png
+    process: none
